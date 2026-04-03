@@ -1,0 +1,29 @@
+{
+  "name": "full-content-generator-skill",
+  "version": "1.0.0",
+  "description": "Instagram Reel + Post content blueprint generator. Generates scene-by-scene scripts, Gemini prompts, voiceover, captions, hashtags, CTA strategy, and static post versions — all from a single command.",
+  "author": {
+    "name": "Ajay",
+    "url": "https://github.com/ajayupadhyay111"
+  },
+  "repository": "https://github.com/ajayupadhyay111/full-content-generator-skill",
+  "license": "MIT",
+  "skills": [
+    "reel"
+  ],
+  "categories": [
+    "Content Creation",
+    "Instagram",
+    "Social Media"
+  ],
+  "tags": [
+    "instagram",
+    "reels",
+    "content-creation",
+    "social-media",
+    "hinglish",
+    "gemini-prompts",
+    "video-script",
+    "carousel-post"
+  ]
+}
